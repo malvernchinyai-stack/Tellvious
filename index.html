@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tellvious Docs</title>
+  <meta name="description" content="Quotations, invoices and bills of quantities for Tellvious Paving & Construction. Works offline.">
+  <meta name="theme-color" content="#2E3841">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <button id="backBtn" class="back" hidden aria-label="Back">‹</button>
+    <img class="topmark" src="img/icon-192.png" alt="">
+    <h1 id="topTitle">Tellvious Docs</h1>
+  </header>
+
+  <main id="view"><div class="loading">Loading…</div></main>
+
+  <nav class="bnav">
+    <a href="#/" data-nav="home"><span class="ni">⌂</span>Home</a>
+    <a href="#/list/quotation" data-nav="quotation"><span class="ni">Q</span>Quotes</a>
+    <a href="#/list/invoice" data-nav="invoice"><span class="ni">I</span>Invoices</a>
+    <a href="#/list/boq" data-nav="boq"><span class="ni">B</span>BOQ</a>
+    <a href="#/more" data-nav="more"><span class="ni">≡</span>More</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/jspdf.umd.min.js"></script>
+  <script src="js/vendor/jspdf.plugin.autotable.min.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/defaults.js"></script>
+  <script src="js/pdf.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
